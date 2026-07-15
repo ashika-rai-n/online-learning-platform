@@ -1,0 +1,104 @@
+/* =============================================================
+   COURSES.CSS — courses listing + course detail page
+   ============================================================= */
+
+.page-header {
+  padding: 44px 0 30px;
+  background: linear-gradient(180deg, rgba(79,70,229,.06), transparent);
+}
+.page-header h1 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 8px; }
+.page-header p { color: var(--text-muted); }
+
+.course-filter-bar {
+  display: flex; align-items: center; gap: 14px;
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 16px 18px;
+  margin-bottom: 30px; flex-wrap: wrap;
+}
+.search-field { position: relative; flex: 1; min-width: 220px; }
+.search-field input { width: 100%; padding: 11px 16px 11px 40px; border-radius: var(--radius-sm); border: 1.5px solid var(--line); font-size: .9rem; background: var(--bg); color: var(--text); }
+.search-field .ic { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--text-muted); }
+.filter-group { display: flex; gap: 10px; }
+.filter-select {
+  padding: 11px 14px; border-radius: var(--radius-sm); border: 1.5px solid var(--line);
+  background: var(--bg); color: var(--text); font-size: .86rem; font-weight: 500;
+}
+
+.results-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.results-bar p { color: var(--text-muted); font-size: .88rem; }
+
+/* ---------- Course details page ---------- */
+.course-details-hero {
+  display: grid; grid-template-columns: 1fr 380px; gap: 36px;
+  padding: 40px 0; align-items: start;
+}
+.course-banner {
+  height: 300px; border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-size: 3rem; font-weight: 800; position: relative; overflow: hidden;
+  margin-bottom: 22px;
+}
+.course-banner .play-btn {
+  position: absolute; width: 68px; height: 68px; border-radius: 50%;
+  background: rgba(255,255,255,.92); color: var(--primary);
+  display: flex; align-items: center; justify-content: center; font-size: 1.4rem;
+  box-shadow: var(--shadow-lg); transition: transform .2s;
+}
+.course-banner .play-btn:hover { transform: scale(1.08); }
+
+.cd-title h1 { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 12px; }
+.cd-title p.desc { color: var(--text-muted); margin-bottom: 18px; }
+.cd-meta-row { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; font-size: .88rem; color: var(--text-muted); }
+.cd-meta-row span { display: flex; align-items: center; gap: 6px; }
+
+.instructor-card {
+  display: flex; align-items: center; gap: 14px;
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 16px 18px; margin-bottom: 24px;
+}
+.instructor-card .av {
+  width: 52px; height: 52px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--secondary), var(--primary));
+  color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800;
+}
+.instructor-card h5 { font-size: .95rem; }
+.instructor-card span { font-size: .8rem; color: var(--text-muted); }
+
+.objectives-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px; margin-bottom: 30px; }
+.objective-item { display: flex; align-items: flex-start; gap: 10px; font-size: .9rem; }
+.objective-item .check { width: 20px; height: 20px; border-radius: 50%; background: rgba(34,197,94,.15); color: var(--accent); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: .7rem; margin-top: 2px; }
+
+.curriculum-section-item { border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 12px; overflow: hidden; }
+.curriculum-header { display: flex; align-items: center; justify-content: space-between; padding: 16px 18px; cursor: pointer; background: var(--card); }
+.curriculum-header h4 { font-size: .92rem; }
+.curriculum-header span { font-size: .78rem; color: var(--text-muted); }
+.curriculum-body { max-height: 0; overflow: hidden; transition: max-height .3s var(--ease); background: var(--bg); }
+.curriculum-body.open { max-height: 600px; }
+.curriculum-lesson { display: flex; align-items: center; gap: 12px; padding: 12px 18px; font-size: .86rem; border-top: 1px solid var(--line); }
+.curriculum-lesson .lesson-ic { color: var(--primary); }
+.curriculum-lesson .lesson-title { flex: 1; }
+.curriculum-lesson .lesson-meta { color: var(--text-muted); font-size: .78rem; }
+
+.review-item { display: flex; gap: 14px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.review-item:last-child { border-bottom: none; }
+.review-item .av { width: 40px; height: 40px; border-radius: 50%; background: var(--line); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .78rem; }
+.review-item h5 { font-size: .88rem; }
+.review-item .stars { color: #F59E0B; font-size: .8rem; margin: 2px 0 6px; }
+.review-item p { font-size: .86rem; color: var(--text-muted); }
+
+.enroll-card {
+  position: sticky; top: 90px;
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius-lg); padding: 26px; box-shadow: var(--shadow-sm);
+}
+.enroll-card .price-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 4px; }
+.enroll-card .price-row .price { font-family: var(--font-display); font-size: 2rem; font-weight: 800; color: var(--primary); }
+.enroll-card .price-row .old-price { text-decoration: line-through; color: var(--text-muted); font-size: 1rem; }
+.enroll-card .discount-note { font-size: .82rem; color: var(--accent); font-weight: 600; margin-bottom: 20px; }
+.enroll-includes { margin: 20px 0; }
+.enroll-includes li { display: flex; align-items: center; gap: 10px; font-size: .86rem; padding: 8px 0; color: var(--text-muted); }
+
+@media (max-width: 1024px) {
+  .objectives-grid { grid-template-columns: 1fr; }
+}

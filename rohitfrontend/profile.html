@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile — Lumen</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="app-body">
+
+<header class="dash-topbar">
+  <button class="mobile-sidebar-toggle icon-btn" aria-label="Menu">☰</button>
+  <a href="index.html" class="logo"><span class="logo-mark">L</span>Lumen</a>
+  <div class="search-box"><span class="ic">🔍</span><input type="text" placeholder="Search..."></div>
+  <div class="topbar-right">
+    <button class="icon-btn" data-notif-bell title="Notifications">🔔<span class="dot-badge"></span></button>
+    <button class="icon-btn" data-dark-toggle title="Toggle dark mode">🌙</button>
+    <a href="profile.html" class="nav-avatar">AS</a>
+  </div>
+</header>
+
+<div class="dash-layout">
+  <aside class="sidebar">
+    <div class="sidebar-section">
+      <a href="dashboard.html"><span class="ic">🏠</span> Dashboard</a>
+      <a href="courses.html"><span class="ic">📚</span> My Courses</a>
+      <a href="notifications.html"><span class="ic">📝</span> Assignments</a>
+      <a href="profile.html"><span class="ic">🎓</span> Certificates</a>
+      <a href="dashboard.html#live"><span class="ic">🎥</span> Live Classes</a>
+    </div>
+    <hr>
+    <div class="sidebar-section">
+      <a href="profile.html" class="active"><span class="ic">👤</span> Profile</a>
+      <a href="settings.html"><span class="ic">⚙️</span> Settings</a>
+      <a href="login.html" data-logout><span class="ic">🚪</span> Logout</a>
+    </div>
+  </aside>
+
+
+  <main class="main-content">
+    <h1 style="font-size:1.5rem;margin-bottom:22px;">My profile</h1>
+
+    <div class="profile-grid">
+      <div class="panel profile-header-card">
+        <div class="profile-pic-wrap">
+          <div class="profile-pic">AS</div>
+          <button class="profile-pic-edit" title="Change photo">✎</button>
+        </div>
+        <h3>Aditi Sharma</h3>
+        <p class="role">Student · Joined March 2024</p>
+        <a href="#personal" class="btn btn-secondary btn-sm btn-block" onclick="document.querySelector('[data-tab=personal]').click()">Edit profile</a>
+        <div class="profile-quick-stats">
+          <div><div class="num">12</div><div class="lbl">Enrolled</div></div>
+          <div><div class="num">7</div><div class="lbl">Completed</div></div>
+          <div><div class="num">5</div><div class="lbl">Certificates</div></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="personal">Personal info</button>
+          <button class="tab-btn" data-tab="security">Change password</button>
+          <button class="tab-btn" data-tab="achievements">Achievements</button>
+          <button class="tab-btn" data-tab="certificates">Certificates</button>
+          <button class="tab-btn" data-tab="completed">Completed courses</button>
+        </div>
+
+        <div class="tab-panel active" id="personal">
+          <div class="panel">
+            <div class="panel-head"><h3>Personal information</h3></div>
+            <form id="profile-form">
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label>Full name</label>
+                  <div class="input-wrap"><input type="text" value="Aditi Sharma"></div>
+                </div>
+                <div class="form-group">
+                  <label>Email address</label>
+                  <div class="input-wrap"><input type="email" value="aditi.sharma@example.com"></div>
+                </div>
+                <div class="form-group">
+                  <label>Phone number</label>
+                  <div class="input-wrap"><input type="tel" value="+91 98765 43210"></div>
+                </div>
+                <div class="form-group">
+                  <label>Location</label>
+                  <div class="input-wrap"><input type="text" value="Meerut, Uttar Pradesh"></div>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Bio</label>
+                <div class="input-wrap"><input type="text" value="Frontend enthusiast learning full-stack development."></div>
+              </div>
+              <button type="submit" class="btn btn-primary">Save changes</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="security">
+          <div class="panel">
+            <div class="panel-head"><h3>Change password</h3></div>
+            <form id="password-form">
+              <div class="form-group">
+                <label>Current password</label>
+                <div class="input-wrap"><input type="password" placeholder="Enter current password"></div>
+              </div>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label>New password</label>
+                  <div class="input-wrap"><input type="password" placeholder="New password"></div>
+                </div>
+                <div class="form-group">
+                  <label>Confirm new password</label>
+                  <div class="input-wrap"><input type="password" placeholder="Confirm new password"></div>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">Update password</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="achievements">
+          <div class="panel">
+            <div class="panel-head"><h3>Learning achievements</h3></div>
+            <div class="achievement-grid">
+              <div class="achievement-card"><div class="medal">🔥</div><h5>7-day streak</h5><span>Earned May 2026</span></div>
+              <div class="achievement-card"><div class="medal">🚀</div><h5>Fast learner</h5><span>Earned Apr 2026</span></div>
+              <div class="achievement-card"><div class="medal">🌙</div><h5>Night owl</h5><span>Earned Mar 2026</span></div>
+              <div class="achievement-card locked"><div class="medal">💯</div><h5>Perfectionist</h5><span>Locked</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="certificates">
+          <div class="panel">
+            <div class="panel-head"><h3>Certificates</h3></div>
+            <div class="certificate-row">
+              <div class="cert-ic">🏆</div>
+              <div style="flex:1"><h5>Python Basics</h5><p>Issued May 12, 2026</p></div>
+              <button class="btn btn-secondary btn-sm">Download</button>
+            </div>
+            <div class="certificate-row">
+              <div class="cert-ic">🏆</div>
+              <div style="flex:1"><h5>HTML &amp; CSS Foundations</h5><p>Issued Feb 3, 2026</p></div>
+              <button class="btn btn-secondary btn-sm">Download</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="completed">
+          <div class="panel">
+            <div class="panel-head"><h3>Completed courses</h3></div>
+            <div class="continue-item">
+              <div class="continue-thumb">PB</div>
+              <div class="continue-info"><h4>Python Basics</h4><div class="meta-row"><span>Amit Roy</span><span>Completed May 2026</span></div></div>
+              <span class="badge green">100%</span>
+            </div>
+            <div class="continue-item">
+              <div class="continue-thumb">HC</div>
+              <div class="continue-info"><h4>HTML &amp; CSS Foundations</h4><div class="meta-row"><span>Rahul Verma</span><span>Completed Feb 2026</span></div></div>
+              <span class="badge green">100%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="sidebar-overlay"></div>
+
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/dashboard.js"></script>
+<script>
+  document.getElementById('profile-form')?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    showToast('Profile updated successfully', 'success');
+  });
+  document.getElementById('password-form')?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    showToast('Password updated successfully', 'success');
+  });
+</script>
+</body>
+</html>

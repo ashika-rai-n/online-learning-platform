@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses — Lumen</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/courses.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">L</span>Lumen</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="courses.html" class="active">Courses</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="profile.html">Profile</a>
+      <a href="settings.html">Settings</a>
+    </div>
+    <div class="nav-actions">
+      <button class="icon-btn" data-dark-toggle title="Toggle dark mode">🌙</button>
+      <a href="profile.html" class="nav-avatar">AS</a>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <h1>Explore courses</h1>
+    <p>920+ courses across development, design, marketing and data science.</p>
+  </div>
+</header>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="course-filter-bar">
+      <div class="search-field">
+        <span class="ic">🔍</span>
+        <input type="text" id="course-search" placeholder="Search courses or instructors...">
+      </div>
+      <div class="filter-group">
+        <select class="filter-select" id="filter-category">
+          <option value="all">All categories</option>
+          <option value="Development">Development</option>
+          <option value="Design">Design</option>
+          <option value="Data Science">Data Science</option>
+          <option value="Marketing">Marketing</option>
+        </select>
+        <select class="filter-select" id="filter-difficulty">
+          <option value="all">All levels</option>
+          <option value="Beginner">Beginner</option>
+          <option value="Intermediate">Intermediate</option>
+          <option value="Advanced">Advanced</option>
+        </select>
+        <select class="filter-select" id="sort-courses">
+          <option value="popular">Most popular</option>
+          <option value="rating">Highest rated</option>
+          <option value="price-low">Price: low to high</option>
+          <option value="price-high">Price: high to low</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="results-bar">
+      <p id="results-count">Loading courses…</p>
+    </div>
+
+    <div class="course-grid" id="courses-grid"></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div>
+      <a href="index.html" class="logo"><span class="logo-mark">L</span>Lumen</a>
+      <p class="about">Lumen helps people build real, job-ready skills through structured courses and live instruction.</p>
+    </div>
+    <div>
+      <h5>Platform</h5>
+      <ul><li><a href="courses.html">Courses</a></li><li><a href="dashboard.html">Dashboard</a></li></ul>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <ul><li><a href="#">About us</a></li><li><a href="#">Careers</a></li></ul>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <p class="contact-line">✉️ support@lumen-learn.com</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Lumen Learning Pvt. Ltd. All rights reserved.</div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/courses.js"></script>
+</body>
+</html>

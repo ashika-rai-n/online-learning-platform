@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings — Lumen</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="app-body">
+
+<header class="dash-topbar">
+  <button class="mobile-sidebar-toggle icon-btn" aria-label="Menu">☰</button>
+  <a href="index.html" class="logo"><span class="logo-mark">L</span>Lumen</a>
+  <div class="search-box"><span class="ic">🔍</span><input type="text" placeholder="Search..."></div>
+  <div class="topbar-right">
+    <button class="icon-btn" data-notif-bell title="Notifications">🔔<span class="dot-badge"></span></button>
+    <button class="icon-btn" data-dark-toggle title="Toggle dark mode">🌙</button>
+    <a href="profile.html" class="nav-avatar">AS</a>
+  </div>
+</header>
+
+<div class="dash-layout">
+  <aside class="sidebar">
+    <div class="sidebar-section">
+      <a href="dashboard.html"><span class="ic">🏠</span> Dashboard</a>
+      <a href="courses.html"><span class="ic">📚</span> My Courses</a>
+      <a href="notifications.html"><span class="ic">📝</span> Assignments</a>
+      <a href="profile.html"><span class="ic">🎓</span> Certificates</a>
+      <a href="dashboard.html#live"><span class="ic">🎥</span> Live Classes</a>
+    </div>
+    <hr>
+    <div class="sidebar-section">
+      <a href="profile.html"><span class="ic">👤</span> Profile</a>
+      <a href="settings.html" class="active"><span class="ic">⚙️</span> Settings</a>
+      <a href="login.html" data-logout><span class="ic">🚪</span> Logout</a>
+    </div>
+  </aside>
+
+
+  <main class="main-content">
+    <h1 style="font-size:1.5rem;margin-bottom:22px;">Settings</h1>
+
+    <div class="settings-grid">
+      <nav class="settings-nav">
+        <a href="#account" class="active">Account</a>
+        <a href="#notifications-pref">Notifications</a>
+        <a href="#appearance">Appearance</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+
+      <div>
+        <div class="panel" id="account">
+          <div class="panel-head"><h3>Personal information</h3></div>
+          <div class="form-grid-2">
+            <div class="form-group"><label>Full name</label><div class="input-wrap"><input type="text" value="Aditi Sharma"></div></div>
+            <div class="form-group"><label>Email address</label><div class="input-wrap"><input type="email" value="aditi.sharma@example.com"></div></div>
+          </div>
+          <button class="btn btn-primary" id="save-account-btn">Save changes</button>
+        </div>
+
+        <div class="panel" id="notifications-pref">
+          <div class="panel-head"><h3>Notification preferences</h3></div>
+          <div class="settings-row">
+            <div><h5>Assignment reminders</h5><p>Get notified before assignment deadlines.</p></div>
+            <label class="toggle-switch"><input type="checkbox" data-label="Assignment reminders" checked><span class="toggle-slider"></span></label>
+          </div>
+          <div class="settings-row">
+            <div><h5>Live class reminders</h5><p>Get a reminder 30 minutes before class starts.</p></div>
+            <label class="toggle-switch"><input type="checkbox" data-label="Live class reminders" checked><span class="toggle-slider"></span></label>
+          </div>
+          <div class="settings-row">
+            <div><h5>Course update emails</h5><p>Email me when a course I'm enrolled in changes.</p></div>
+            <label class="toggle-switch"><input type="checkbox" data-label="Course update emails"><span class="toggle-slider"></span></label>
+          </div>
+          <div class="settings-row">
+            <div><h5>Weekly progress summary</h5><p>A recap of your learning activity every Monday.</p></div>
+            <label class="toggle-switch"><input type="checkbox" data-label="Weekly progress summary" checked><span class="toggle-slider"></span></label>
+          </div>
+        </div>
+
+        <div class="panel" id="appearance">
+          <div class="panel-head"><h3>Appearance</h3></div>
+          <div class="settings-row">
+            <div><h5>Dark mode</h5><p>Switch the interface to a darker color scheme.</p></div>
+            <label class="toggle-switch"><input type="checkbox" data-dark-toggle><span class="toggle-slider"></span></label>
+          </div>
+          <div class="settings-row">
+            <div><h5>Language</h5><p>Choose the language used across Lumen.</p></div>
+            <select class="select-field" id="language-select">
+              <option>English</option>
+              <option>Hindi</option>
+              <option>Spanish</option>
+              <option>French</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="panel" id="privacy">
+          <div class="panel-head"><h3>Privacy settings</h3></div>
+          <div class="settings-row">
+            <div><h5>Public profile</h5><p>Allow other learners to see your profile and achievements.</p></div>
+            <label class="toggle-switch"><input type="checkbox" data-label="Public profile" checked><span class="toggle-slider"></span></label>
+          </div>
+          <div class="settings-row">
+            <div><h5>Show learning activity</h5><p>Display your recent activity on your public profile.</p></div>
+            <label class="toggle-switch"><input type="checkbox" data-label="Show learning activity"><span class="toggle-slider"></span></label>
+          </div>
+          <div class="settings-row">
+            <div><h5>Two-factor authentication</h5><p>Add an extra layer of security to your account.</p></div>
+            <label class="toggle-switch"><input type="checkbox" data-label="Two-factor authentication"><span class="toggle-slider"></span></label>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>Account actions</h3></div>
+          <div class="settings-row">
+            <div><h5>Log out</h5><p>Sign out of Lumen on this device.</p></div>
+            <a href="login.html" class="btn btn-secondary btn-sm" data-logout>Logout</a>
+          </div>
+          <div class="settings-row">
+            <div><h5>Delete account</h5><p>Permanently remove your account and all learning data.</p></div>
+            <button class="btn btn-danger btn-sm" data-modal-open="delete-modal">Delete account</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="sidebar-overlay"></div>
+
+<div class="modal-overlay" id="delete-modal">
+  <div class="modal-box">
+    <h3>Delete your account?</h3>
+    <p>This permanently removes your courses, progress and certificates. This cannot be undone.</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-modal-close>Cancel</button>
+      <button class="btn btn-danger" id="confirm-delete-btn">Delete account</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/dashboard.js"></script>
+<script>
+  document.getElementById('save-account-btn')?.addEventListener('click', () => showToast('Account details saved', 'success'));
+  document.getElementById('confirm-delete-btn')?.addEventListener('click', () => {
+    closeModal('delete-modal');
+    showToast('Account deletion requested', 'info');
+  });
+</script>
+</body>
+</html>

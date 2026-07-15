@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumen — Learn Without Limits</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ===== Navbar ===== -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">L</span>Lumen</a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="courses.html">Courses</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="profile.html">Profile</a>
+      <a href="settings.html">Settings</a>
+      <a href="login.html" data-logout style="display:none">Logout</a>
+    </div>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-ghost">Log in</a>
+      <a href="register.html" class="btn btn-primary">Get started</a>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== Hero ===== -->
+<header class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> Trusted by 40,000+ learners</span>
+      <h1>Learn skills that move your <span>career forward</span></h1>
+      <p class="lead">Lumen brings expert-led courses, live classes and hands-on projects into one focused place — so you can build real skill, not just watch videos.</p>
+      <div class="hero-cta">
+        <a href="register.html" class="btn btn-primary">Start learning free</a>
+        <a href="courses.html" class="btn btn-secondary">Browse courses</a>
+      </div>
+      <div class="hero-trust">
+        <div class="avatar-stack"><span>AS</span><span>RV</span><span>SK</span><span>+</span></div>
+        <p><strong>4.8/5</strong> average rating from 12,000+ reviews</p>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card main">
+        <h4>UI/UX Design Masterclass</h4>
+        <p>Module 4 of 9 · Sara Khan</p>
+        <div class="mini-bar"><i style="width:62%"></i></div>
+      </div>
+      <div class="hero-card stat">
+        <div class="ring-progress" style="--pct:72"><span>72%</span></div>
+        <p style="text-align:center">Course complete</p>
+      </div>
+      <div class="hero-card badge">
+        <h4>🔥 Live now</h4>
+        <p>React Hooks Deep Dive with 214 learners</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Features ===== -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-tag">Why Lumen</span>
+        <h2>Everything you need to learn effectively</h2>
+      </div>
+      <p>Designed around the way people actually finish courses — short lessons, live accountability and visible progress.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">🎯</div>
+        <h3>Structured learning paths</h3>
+        <p>Curriculum built by working instructors, broken into lessons you can finish in one sitting.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🎥</div>
+        <h3>Live classes</h3>
+        <p>Join scheduled sessions for real-time doubt solving, not just pre-recorded video.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">📊</div>
+        <h3>Progress you can see</h3>
+        <p>Track streaks, completion and certificates from a single dashboard.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🏆</div>
+        <h3>Verified certificates</h3>
+        <p>Share proof of what you learned directly to your resume or LinkedIn.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Categories ===== -->
+<section class="section alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-tag">Categories</span>
+        <h2>Pick a path to start with</h2>
+      </div>
+    </div>
+    <div class="category-grid">
+      <a href="courses.html" class="category-card reveal"><div class="ic">💻</div><h4>Development</h4><span>320 courses</span></a>
+      <a href="courses.html" class="category-card reveal"><div class="ic">🎨</div><h4>Design</h4><span>180 courses</span></a>
+      <a href="courses.html" class="category-card reveal"><div class="ic">📈</div><h4>Marketing</h4><span>140 courses</span></a>
+      <a href="courses.html" class="category-card reveal"><div class="ic">📊</div><h4>Data Science</h4><span>210 courses</span></a>
+      <a href="courses.html" class="category-card reveal"><div class="ic">📷</div><h4>Photography</h4><span>90 courses</span></a>
+      <a href="courses.html" class="category-card reveal"><div class="ic">🗣️</div><h4>Language</h4><span>75 courses</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Popular courses ===== -->
+<section class="section" id="courses">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-tag">Popular right now</span>
+        <h2>Courses learners love</h2>
+      </div>
+      <a href="courses.html" class="btn btn-secondary">View all courses</a>
+    </div>
+    <div class="course-grid" id="preview-courses-grid"></div>
+  </div>
+</section>
+
+<!-- ===== Stats ===== -->
+<section class="section">
+  <div class="container">
+    <div class="stats-band">
+      <div class="stat-item"><span class="num">40K+</span><span class="lbl">Active students</span></div>
+      <div class="stat-item"><span class="num">920+</span><span class="lbl">Courses available</span></div>
+      <div class="stat-item"><span class="num">180+</span><span class="lbl">Expert instructors</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Testimonials ===== -->
+<section class="section alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-tag">Testimonials</span>
+        <h2>What learners are saying</h2>
+      </div>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card reveal">
+        <div class="quote-mark">“</div>
+        <p class="quote">The live classes made all the difference — I could actually ask questions instead of getting stuck on a video.</p>
+        <div class="testimonial-person"><div class="av">PK</div><div><h5>Priya Kapoor</h5><span>Frontend Developer</span></div></div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="quote-mark">“</div>
+        <p class="quote">I finished my first certificate in three weeks. The progress tracker kept me honest about showing up daily.</p>
+        <div class="testimonial-person"><div class="av">RM</div><div><h5>Rohan Mehta</h5><span>Data Analyst</span></div></div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="quote-mark">“</div>
+        <p class="quote">Clean, fast, and the instructors clearly teach for a living. Best value course platform I've used.</p>
+        <div class="testimonial-person"><div class="av">SN</div><div><h5>Sana Nair</h5><span>Product Designer</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <h2>Ready to start your next skill?</h2>
+      <p>Create a free account and get access to starter courses, a personal dashboard and your first certificate path.</p>
+      <div class="cta-actions">
+        <a href="register.html" class="btn btn-primary">Create free account</a>
+        <a href="courses.html" class="btn btn-secondary">Explore courses</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="container">
+    <div>
+      <a href="index.html" class="logo"><span class="logo-mark">L</span>Lumen</a>
+      <p class="about">Lumen helps people build real, job-ready skills through structured courses and live instruction.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Twitter">𝕏</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="YouTube">▶</a>
+      </div>
+    </div>
+    <div>
+      <h5>Platform</h5>
+      <ul>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="register.html">Become an instructor</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <p class="contact-line">📍 42 MG Road, Meerut, UP</p>
+      <p class="contact-line">✉️ support@lumen-learn.com</p>
+      <p class="contact-line">📞 +91 120 456 7890</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Lumen Learning Pvt. Ltd. All rights reserved.</div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/courses.js"></script>
+</body>
+</html>
