@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — Lumen</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/login.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="auth-page">
+  <div class="auth-side">
+    <a href="index.html" class="logo"><span class="logo-mark">L</span>Lumen</a>
+    <div class="auth-copy">
+      <h2>Pick up right where you left off.</h2>
+      <p>Your courses, live classes and progress are all waiting for you inside your dashboard.</p>
+    </div>
+    <div class="auth-quote">
+      "The structured paths and live classes made this the first course platform I actually finished."
+      <strong>— Priya Kapoor, Frontend Developer</strong>
+    </div>
+  </div>
+
+  <div class="auth-form-side">
+    <div class="auth-card">
+      <h1>Welcome back</h1>
+      <p class="sub">Log in to continue your learning journey.</p>
+
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label for="login-email">Email address</label>
+          <div class="input-wrap">
+            <input type="email" id="login-email" placeholder="you@example.com" autocomplete="email">
+          </div>
+          <span class="field-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <div class="input-wrap">
+            <input type="password" id="login-password" placeholder="Enter your password" autocomplete="current-password">
+            <button type="button" class="toggle-pass" id="toggle-login-pass">Show</button>
+          </div>
+          <span class="field-error"></span>
+        </div>
+
+        <div class="form-row-inline">
+          <label class="checkbox-row">
+            <input type="checkbox" id="remember-me"> Remember me
+          </label>
+          <a href="#" class="link-accent" data-modal-open="forgot-modal">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Log in</button>
+
+        <div class="divider-row">or continue with</div>
+        <div class="social-btns">
+          <button type="button" class="btn btn-secondary">Google</button>
+          <button type="button" class="btn btn-secondary">GitHub</button>
+        </div>
+
+        <p class="auth-switch">Don't have an account? <a href="register.html" class="link-accent">Sign up</a></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Forgot password modal -->
+<div class="modal-overlay" id="forgot-modal">
+  <div class="modal-box">
+    <h3>Reset your password</h3>
+    <p>Enter the email linked to your account and we'll send a reset link.</p>
+    <div class="form-group">
+      <label for="forgot-email">Email address</label>
+      <div class="input-wrap"><input type="email" id="forgot-email" placeholder="you@example.com"></div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-modal-close>Cancel</button>
+      <button class="btn btn-primary" id="forgot-submit">Send reset link</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/login.js"></script>
+<script>
+  document.getElementById('forgot-submit').addEventListener('click', () => {
+    closeModal('forgot-modal');
+    showToast('Reset link sent — check your inbox', 'success');
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — Lumen</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="app-body" id="dash-root">
+
+<!-- ===== Top bar ===== -->
+<header class="dash-topbar">
+  <button class="mobile-sidebar-toggle icon-btn" aria-label="Menu">☰</button>
+  <a href="index.html" class="logo"><span class="logo-mark">L</span>Lumen</a>
+  <div class="search-box">
+    <span class="ic">🔍</span>
+    <input type="text" placeholder="Search courses, lessons, instructors...">
+  </div>
+  <div class="topbar-right">
+    <button class="icon-btn" data-notif-bell title="Notifications">🔔<span class="dot-badge"></span></button>
+    <button class="icon-btn" data-dark-toggle title="Toggle dark mode">🌙</button>
+    <a href="profile.html" class="nav-avatar">AS</a>
+  </div>
+</header>
+
+<div class="dash-layout">
+  <!-- ===== Sidebar ===== -->
+  <aside class="sidebar">
+    <div class="sidebar-section">
+      <a href="dashboard.html" class="active"><span class="ic">🏠</span> Dashboard</a>
+      <a href="courses.html"><span class="ic">📚</span> My Courses</a>
+      <a href="notifications.html"><span class="ic">📝</span> Assignments</a>
+      <a href="profile.html"><span class="ic">🎓</span> Certificates</a>
+      <a href="dashboard.html#live"><span class="ic">🎥</span> Live Classes</a>
+    </div>
+    <hr>
+    <div class="sidebar-section">
+      <a href="profile.html"><span class="ic">👤</span> Profile</a>
+      <a href="settings.html"><span class="ic">⚙️</span> Settings</a>
+      <a href="login.html" data-logout><span class="ic">🚪</span> Logout</a>
+    </div>
+  </aside>
+
+  <!-- ===== Main content ===== -->
+  <main class="main-content">
+    <div class="welcome-banner">
+      <div>
+        <h1>Welcome back, Aditi 👋</h1>
+        <p>You're 68% through Web Development Bootcamp — 12 lessons left to finish this week.</p>
+      </div>
+      <a href="courses.html" class="btn btn-primary" style="background:#fff;color:var(--primary)">Continue learning</a>
+    </div>
+
+    <div class="stat-cards">
+      <div class="stat-card"><div class="ic">📚</div><div><div class="num" id="stat-enrolled">0</div><div class="lbl">Courses enrolled</div></div></div>
+      <div class="stat-card"><div class="ic">✅</div><div><div class="num" id="stat-completed">0</div><div class="lbl">Completed</div></div></div>
+      <div class="stat-card"><div class="ic">⏱️</div><div><div class="num" id="stat-hours">0</div><div class="lbl">Hours learned</div></div></div>
+      <div class="stat-card"><div class="ic">🏆</div><div><div class="num" id="stat-certificates">0</div><div class="lbl">Certificates</div></div></div>
+    </div>
+
+    <div class="dash-grid">
+      <!-- Left column -->
+      <div>
+        <div class="panel">
+          <div class="panel-head"><h3>Continue learning</h3><a href="courses.html">View all</a></div>
+          <div id="continue-learning-list"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>Your progress this week</h3></div>
+          <div class="progress-card-grid">
+            <div class="course-card">
+              <div class="course-thumb">WD</div>
+              <div class="course-body">
+                <span class="course-cat">Development</span>
+                <h3>Web Development Bootcamp</h3>
+                <div class="course-progress-row"><div class="mini-bar"><i style="width:68%"></i></div><span>68%</span></div>
+              </div>
+            </div>
+            <div class="course-card">
+              <div class="course-thumb">UX</div>
+              <div class="course-body">
+                <span class="course-cat">Design</span>
+                <h3>UI/UX Design Masterclass</h3>
+                <div class="course-progress-row"><div class="mini-bar"><i style="width:30%"></i></div><span>30%</span></div>
+              </div>
+            </div>
+            <div class="course-card">
+              <div class="course-thumb">RX</div>
+              <div class="course-body">
+                <span class="course-cat">Development</span>
+                <h3>Advanced React &amp; Redux</h3>
+                <div class="course-progress-row"><div class="mini-bar"><i style="width:12%"></i></div><span>12%</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right column -->
+      <div>
+        <div class="panel" id="live">
+          <div class="panel-head"><h3>Upcoming live classes</h3></div>
+          <div id="dash-live-list"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>Notifications</h3><a href="notifications.html">View all</a></div>
+          <div id="dash-notif-list"></div>
+        </div>
+
+        <div class="panel">
+          <div class="calendar-head">
+            <h3 id="calendar-month-label" style="font-size:.95rem"></h3>
+          </div>
+          <div class="calendar-grid" id="calendar-grid"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>Quick actions</h3></div>
+          <div class="quick-actions">
+            <a href="courses.html" class="quick-action-btn"><span class="ic">🔍</span> Browse courses</a>
+            <a href="#" class="quick-action-btn" data-modal-open="assignment-modal"><span class="ic">📝</span> Submit work</a>
+            <a href="profile.html" class="quick-action-btn"><span class="ic">🎓</span> View certificates</a>
+            <a href="settings.html" class="quick-action-btn"><span class="ic">⚙️</span> Settings</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="sidebar-overlay"></div>
+
+<div class="modal-overlay" id="assignment-modal">
+  <div class="modal-box">
+    <h3>Submit assignment</h3>
+    <p>Upload your work for JavaScript DOM Manipulation — Module 6.</p>
+    <div class="form-group">
+      <label>File</label>
+      <div class="input-wrap"><input type="file"></div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-modal-close>Cancel</button>
+      <button class="btn btn-primary" id="submit-assignment-btn">Submit</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/dashboard.js"></script>
+<script>
+  document.getElementById('submit-assignment-btn')?.addEventListener('click', () => {
+    closeModal('assignment-modal');
+    showToast('Assignment submitted successfully', 'success');
+  });
+</script>
+</body>
+</html>
